@@ -2,6 +2,8 @@
 
 Complete xUnit test project suite housing unit tests, integration facts, and performance benchmarks for all assemblies.
 
+* **Target Framework:** `net10.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Analytical](https://github.com/ZiolkowskiJakub/DiGi.Analytical/wiki)
 *   [DiGi.ComputeSharp](https://github.com/ZiolkowskiJakub/DiGi.ComputeSharp/wiki)
