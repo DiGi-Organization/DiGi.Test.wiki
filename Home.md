@@ -1,5 +1,3 @@
-# DiGi.Test Wiki
-
 Complete xUnit test project suite housing unit tests, integration facts, and performance benchmarks for all assemblies.
 
 * **Target Framework:** `net10.0`
